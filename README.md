@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-dotnet](https://github.com/kiyo7447/samples-dotnet/tree/main/rabbitmq-redis) に統合しました。今後の更新は統合先で行います。
+
 # クラウドネイティブアプリのサンプル（RabbitMQ / Redis）
 
 RabbitMQとRedisを.NETから使うコンソールアプリのサンプルです。
